@@ -219,5 +219,20 @@ The discussion in Section 6.1 may be helpful.
 \end{enumerate}
 \end{solution}
 
+%------------------------- Problem 9 -------------------------
+\miquestion TODO
+
+%------------------------- Problem 10 -------------------------
+\miquestion Let $g(x)=\sum_{n=0}^{\infty}b_{n}x^{n}$ converge on $(-R, R)$, and assume $(x_{n}) \to 0$ with $x_{n} \neq 0$. If $g(x_{n})=0$ for all $n \in \textbf{N}$,
+show that $g(x)$ must be identically zero on all of $(-R, R)$.
+
+\begin{solution}
+  By continuity, we have $g(0)=0$ hence $b_{0}=0$. The rest is the same as exercise 8(a). For $x \neq 0$, we may divide by $x$ to get the power series
+  \[h(x) = b_{1} + b_{2}x + b_{3}x^2 + ...\]
+  We still have $h(x_{n})=0$ for all $n$ since $h(x_{n}) = \frac{g(x_{n})}{x_{n}} = 0$.
+
+  Taking $x_{n} \to 0$ and by continuity, we have $h(0)=0$ hence $b_{1}=0$. The rest is induction.
+\end{solution}
+
 \end{questions}
 \end{document}
