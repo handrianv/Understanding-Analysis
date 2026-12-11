@@ -185,5 +185,39 @@ The discussion in Section 6.1 may be helpful.
   \[\sum_{n=1}^{\infty}\frac{n^2}{2^{n}}=\frac{1}{2}\sum_{n=1}^{\infty}\frac{n^2}{2^{n-1}} = 6\]
 \end{solution}
 
+%------------------------- Problem 7 -------------------------
+\miquestion TODO
+
+%------------------------- Problem 8 -------------------------
+\miquestion
+\begin{enumerate}[label=(\alph*)]
+  \item Show that power series representations are unique. If we have
+  \[\sum_{n=0}^{\infty} a_{n}x^{n} = \sum_{n=0}^{\infty} b_{n}x^{n}\]
+  for all $x$ in an interval $(-R, R)$, prove that $a_{n}=b_{n}$ for all $n=0, 1, 2, ...$
+  \item Let $f(x)=\sum_{n=0}^{\infty}a_{n}x^{n}$ converge on $(-R, R)$, and assume $f'(x)=f(x)$ for all $x \in (-R, R)$ and $f(0)=1$. Deduce the value of $a_{n}$.
+\end{enumerate}
+
+\begin{solution}
+\begin{enumerate}[label=(\alph*)]
+  \item Induction. For the base case, for $x=0$ we have $a_{0}=b_{0}$. For the induction, suppose we have $a_{i}=b_{i}$ for all $i < n$. We'll prove
+  that $a_{n}=b_{n}$.
+
+  We first cancel the first $n$ terms that're equal
+  \[\sum_{i=n}^{\infty}a_{i}x^{i}=\sum_{i=n}^{\infty}b_{i}x^{i}\]
+  Next, for $x \neq 0$ we may divide both series by $x^{n}$ to get another power series
+  \[\sum_{i=n}\frac{a_{i}x^{i}}{x^{n}} = a_{n} + a_{n+1}x + a_{n+2}x^{2} + ... = b_{n} + b_{n+1}x + b_{n+2}x^{2} + ...\]
+
+  This new series also converges on $(-R, R)$; it's the product of a convergent series with a constant $1/x^{n}$. 
+  
+  Combined with the fact that power series are continuous, we can take the limit of $x$ to zero to get:
+  \[\lim_{x \to 0} (a_{n} + a_{n+1}x + a_{n+2}x^{2} + ..) = a_{n} = \lim_{x \to 0} (b_{n} + b_{n+1}x + b_{n+2}x^{2} + ..) = b_{n}\]
+
+  \item From $f(0)=1$ we can deduce $a_{0}=1$. Now we have
+  \[f(x) = 1 + a_{1}x + a_{2}x^{2} + a_{3}x^{3} + ...\]
+  \[f'(x) = a_{1} + 2a_{2}x + 3a_{3}x^{2} + 4a_{4}x^{3} + ...\]
+  By part (a), we can match the coefficients to conclude that $a_{1}=1, a_{2}=\frac{1}{2}, a_{3}=\frac{1}{6}, ...$ or in general $a_{n}=\frac{1}{n!}$.
+\end{enumerate}
+\end{solution}
+
 \end{questions}
 \end{document}
