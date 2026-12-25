@@ -67,7 +67,7 @@
     Note how this still agrees with part (ii) of the Fundamental Theorem.
 
     $f$ is integrable everywhere hence $F$ is continuous everywhere.
-    
+
     $f$ is continuous at $x \neq 0$ so $F'(x)=f(x)$ at $x \neq 0$ as well.
 \end{enumerate}
 \end{solution}
@@ -81,7 +81,27 @@
 \end{enumerate}
 
 \begin{solution}
+    \begin{enumerate}[label=(\alph*)]
+        \item False. Derivatives are not necessarily continuous. See section 5.1.
+        \item In other words, is a continuous function on $[a, b]$ the derivative of some other function on $[a, b]$?
+        
+        Yes. $g$ is integrable because it's continuous on $[a, b]$. By the Fundamental Theorem, if $G=\int_{a}^{x}g$ then $G'=g$.
+        
+        \item False. For a counterexample, let's use a function with a removable discontinuity.
+        \[
+            h(x)=
+                \begin{cases}
+                0 & \text{if } x \neq 0\\
+                1 & x = 0\\
+                \end{cases}
+        \]
+        for $x \in [-1, 1]$.
+        
+        The intuition is that the single point of discontinuity does not affect the area, so the rate of change of the integral is still nice and smooth
+        (hence differentiable).
 
+        Here $H(x)=0$ everywhere so $H'(x)=0$ everwhere as well. But $h$ is discontinuous at 0.
+    \end{enumerate}
 \end{solution}
 
 %------------------------- Problem 3 -------------------------
